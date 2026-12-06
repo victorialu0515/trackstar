@@ -1,0 +1,3 @@
+Triple Jump	9.34
+Shotput	6.17
+Long Jump	4.17

@@ -1,0 +1,5 @@
+Split name	First exercise	Sets x Reps	Weight (lbs)	Second exercise	Sets x Reps	Weight	Third exercise	Sets x Reps	Weight	Fourth exercise	Sets x Reps	Weight
+Ab Circuit	Plank	3x30	N/A	V Sit Ups	3x10	N/A	Russian Twists	3x20	5 lbs	Bicycles	3x15	N/A
+Track Circuit #1	Sprint	3x5	N/A	Goblet Squat	3x15	10-30 lbs	Plank	3x30	N/A	Hip Thrust	3x20	10-40 lbs
+Track Circuit #2	Cycling	5 min	N/A	Box jumps	4x20	N/A	Skip Rope	1 min	N/A
+Legs	Barbell Squats	3x4	60-120 lbs	Calf Raises	4x25	10-20 lbs	Bulgrian Split Squats	3x8	10-40 lbs	Leg Raises	3x8	N/A

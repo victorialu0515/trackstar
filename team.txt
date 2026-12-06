@@ -1,0 +1,32 @@
+Name	Category	Event	PB1	Event	PB2	Event	PB3		
+Victoria Lu	Senior	Triple Jump	9.34	Shotput	6.17	Long Jump	4.17		
+Carol Rong	Senior	Long Jump	5.34	Triple Jump	10.44	100m	11.25		
+Elise Su	Novice	100m	14.66	S Hurdles	16				
+Tiah Cararah	Senior	Long Jump	4.53	100m	14.26	High Jump	1.35		
+Michelle Man	Senior	Shotput	5.42						
+Scarlett Lu	Novice	Long Jump	3.03	Triple Jump	7.54				
+Maria Annibale	Junior	Long Jump	4.80	Triple Jump	10.01				
+Kenyah Fullerton	Junior	200m	29.16	400m	1:07.18	M Hurdles	55.57		
+Summer Phipps	Junior	100m	14.21	S Hurdles	14.05				
+Tessa Robitaille	Junior	High Jump	1.20	Shotput	6.20				
+Katelyn Mak	Junior	100m	14.13						
+Audrey Gage	Senior	800m	2:32.45	1500m	5:17.73				
+Mary Mei	Senior	Shotput	6.54	Discus	18.94				
+Molly Clark	Junior	Triple Jump	7.96						
+Eden Lacey	Junior	Long Jump	3.36	Shotput	5.26				
+Serena Young	Junior	S Hurdles	15.84	Long Jump	2.93				
+Isabella Sepa	Novice	100m	14.87	S Hurdles	18.27	200m	31.28		
+Sienna Grossi	Senior	1500m	5:57.84	Steeple	9:19.12				
+Madeleine Wolff	Novice	800m	2:40.00	1500m	5:36.13	Triple Jump	7.35		
+Molly Shievitz	Junior	Discus	12.28	Javelin	8.94				
+Piper Swartz	Junior	Shotput	7.51	Javelin	18.34				
+Mira Ghai	Novice	100m	14.82	200m	30.8	400m	1:17.09		
+Grace White	Junior	100m	16.30	Long Jump	3.61				
+Allison Liu	Senior	Shotput	4.76	Discus	16.56				
+Julia Tontodonati	Senior	100m	14.99						
+Ella Soon-Shiong	Senior	High Jump	1.00	Discus	14.09				
+Alex Kent	Junior	100m	15.94	Short Hurdles	17.35	Triple Jump	7.87		
+Evelyn Hvoric	Senior	High Jump	1.20	400m	1:20.00				
+Jessica Lee	Junior	Shotput	6.68	Discus	17.16	Javelin	14.31		
+Marilena McConnell	Novice	400m	1:10.17	High Jump	1.20	Triple Jump	9.10		
+Ansley Blumer	Novice	Shotput	5.72	Discus	15.57				
